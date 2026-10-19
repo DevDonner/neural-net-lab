@@ -1,0 +1,30 @@
+{
+  "name": "neural-net-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Five small neural networks train on the same data — watch which ones can actually learn it. DevDonner lab.",
+  "scripts": {
+    "dev": "vite --port 4183",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4183",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^26.6.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1"
+  }
+}
